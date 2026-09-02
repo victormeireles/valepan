@@ -1,0 +1,272 @@
+# Valepan
+
+> Pães premium para hamburguerias desde 1991. Brioche, pretzel, australiano e hot dog com entrega em RJ, SP e MG.
+
+Este arquivo reúne o texto completo das páginas listadas em https://valepan.com/llms.txt
+
+Fonte: https://valepan.com/llms/sobre.md
+
+# Sobre a Valepan
+
+Fonte: https://valepan.com/#sobre
+
+A Valepan nasceu em 1991 em Resende (RJ). De padaria de bairro passou a referência industrial em pães para hamburguerias, unindo o cuidado do artesão à precisão da linha de produção.
+
+Produz cerca de 150 mil pães por dia. Se a produção diária fosse enfileirada, cobriria o gramado de dois Maracanãs.
+
+O pão precisa chegar igual em todas as lojas, suportar calor, molho e montagem, e ainda entregar sabor. Quem vive de hambúrguer percebe na hora quando o pão muda.
+
+## O problema que a Valepan resolve
+
+O pão parece detalhe até estragar o lanche. Carne, queijo e molho não salvam um pão que esfarela, amassa ou não segura a montagem.
+
+Situações típicas que o site descreve:
+
+- Corte traidor — corte que compromete a montagem
+- Pão covarde — sem estrutura para o recheio
+- Pão dramático — rouba a cena do hambúrguer
+- Pão esponja — miolo esponjoso demais para o sanduíche
+
+## Parceiros citados no site
+
+Academia Militar das Agulhas Negras (AMAN), Sampa Burger (São Paulo), Santowich (Rio de Janeiro), Mariazinha (São José dos Campos), Rede Graal e Sanduba do Careca.
+
+## Posicionamento
+
+Slogan: “Hambúrguer bom começa pelo pão.”
+
+Público: hamburguerias, dogueiras e distribuidores de food service. A Valepan não vende no varejo ao consumidor final pelo site.
+
+Vídeo institucional da fábrica: https://www.youtube.com/embed/kyF4o5RU9co
+
+Fonte: https://valepan.com/llms/produtos.md
+
+# Catálogo de produtos Valepan
+
+Fonte: https://valepan.com/#produtos
+
+Linha de pães artesanais para hambúrguer, hot dog e mini brioche. Preços não são publicados; orçamento pelo WhatsApp +55 24 99978-4591 ou comercial@valepan.com.
+
+## Embalagem e diâmetro de referência
+
+| Gramatura | Diâmetro de referência | Unidades por caixa |
+|-----------|------------------------|--------------------|
+| 50 g | 8,5–9,5 cm | 60 un. |
+| 60 g | 9,5–10,5 cm | 48 un. |
+| 65 g | 10,5–11,5 cm | 48 un. |
+| 75 g | 11–12 cm | 48 un. |
+| Hot dog (70 g e 90 g) | Consulte o comercial | 48 un. |
+| Mini brioche (20 g) | Consulte o comercial | 144 un. |
+
+No geral a caixa tem 48 pães; na gramatura 50 g vêm 60 unidades. Mini brioche: 144 unidades por caixa.
+
+## Hambúrguer
+
+### Hambúrguer Brioche
+
+Gramaturas: 50 g, 60 g, 65 g, 75 g.
+
+Brioche macio, levemente adocicado, com boa estrutura para montagens gourmet e alto padrão visual.
+
+### Hambúrguer Tradicional com Gergelim
+
+Gramaturas: 50 g, 60 g, 65 g, 75 g.
+
+Linha tradicional com gergelim no topo — aparência clássica e textura crocante.
+
+### Hambúrguer Tradicional
+
+Gramaturas: 50 g, 60 g, 65 g, 75 g.
+
+O clássico da casa: formato estável, miolo uniforme e performance na chapa para alto volume.
+
+### Hambúrguer Brioche com Gergelim
+
+Gramaturas: 60 g, 65 g.
+
+Brioche com acabamento de gergelim — sabor amanteigado com contraste visual e crocante no topo.
+
+### Hambúrguer Tradicional Pincelado
+
+Gramaturas: 50 g, 60 g, 65 g, 75 g.
+
+Tradicional com acabamento pincelado, realçando cor e brilho na vitrine e na entrega.
+
+### Hambúrguer Pretzel
+
+Gramaturas: 60 g.
+
+Estilo pretzel com sabor marcante e casca característica — para cardápios diferenciados.
+
+### Hambúrguer Brioche Premium
+
+Gramaturas: 60 g, 65 g.
+
+Brioche de perfil premium para operações que buscam presença forte no prato e maciez.
+
+### Hambúrguer Australiano
+
+Gramaturas: 50 g, 60 g, 65 g.
+
+Australian bun redondo, topo levemente polvilhado — smash e burgers médios.
+
+### Hambúrguer Brioche Gergelim Duo
+
+Gramaturas: 60 g, 65 g.
+
+Brioche com gergelim em duas faces, visual simétrico e crocância em cima e embaixo.
+
+### Hambúrguer Brioche Royal
+
+Gramaturas: 60 g.
+
+Brioche Royal com perfil elevado — cardápios signature e sanduíches mais altos.
+
+### Hambúrguer Brioche Royal Ouro
+
+Gramaturas: 60 g.
+
+Linha Royal Ouro: acabamento dourado e presença premium.
+
+## Hot dog
+
+### Hot Dog
+
+Gramatura: 70 g. Embalagem: 48 un.
+
+Formato clássico para dogueiras, quiosques e operações de alto giro.
+
+### Hot Dog Brioche
+
+Gramatura: 70 g. Embalagem: 48 un.
+
+Maciez, leve adocicado e contraste com molhos e linguiça.
+
+### Hot Dog Big
+
+Gramatura: 90 g. Embalagem: 48 un.
+
+Formato maior para recheios generosos.
+
+## Mini brioche
+
+### Mini Brioche
+
+Gramatura: 20 g. Embalagem: 144 un.
+
+Para sliders, eventos e degustações.
+
+### Mini Cortado
+
+Gramatura: 20 g. Embalagem: 144 un.
+
+Já cortado, pronto para montagem rápida em sliders, eventos e degustações.
+
+Fonte: https://valepan.com/llms/logistica.md
+
+# Logística e cobertura Valepan
+
+Fonte: https://valepan.com/#logistica
+
+A Valepan entrega pão fresco até a hamburgueria por meio de distribuidores parceiros, com o padrão e a cadência que o cardápio exige.
+
+## Área de atendimento
+
+Hoje: Rio de Janeiro, São Paulo e Minas Gerais. A rede está sendo ampliada para novos estados.
+
+Distribuidores de outros estados podem falar sobre parceria pelo WhatsApp +55 24 99978-4591 ou pela área de contato: https://valepan.com/#contato
+
+## Prazos (lead time)
+
+- Distribuidoras: 2 dias úteis
+- Hamburgueria: depende da região — consulte o comercial
+
+## Entrega e paletização
+
+- Carga de caminhão: carga batida (sem paletizar), salvo combinado de paletização
+- Paletização: cada andar com 6 caixas; 42 a 48 caixas por pallet
+
+Fonte: https://valepan.com/llms/faq.md
+
+# Perguntas frequentes — Valepan
+
+Fonte: https://valepan.com/#faq
+
+## Qual a validade dos pães?
+
+21 dias em temperatura ambiente. 90 dias congelado + 5 dias após descongelar.
+
+## Como é a entrega de caminhão?
+
+Carga batida (sem paletizar).
+
+## Como é a paletização?
+
+No pallet, cada andar com 6 caixas — total de 42 a 48 caixas por pallet.
+
+## Quantas unidades vêm em cada caixa?
+
+No geral, a caixa possui 48 pães; na gramatura 50 g vêm 60 unidades. Mini brioche: 144 unidades por caixa.
+
+## Qual o prazo de entrega (lead time)?
+
+Para distribuidoras: 2 dias úteis. Para hamburgueria: depende da sua região — consulte o comercial.
+
+## Como pedir orçamento?
+
+WhatsApp +55 24 99978-4591 (seg. a sex., 8h às 18h) ou comercial@valepan.com. Preços não são publicados no site.
+
+Fonte: https://valepan.com/llms/contato.md
+
+# Contato comercial — Valepan
+
+Fonte: https://valepan.com/#contato
+
+Orçamento, troca de fornecedor, visita ou parceria de distribuição. Atendimento em horário comercial.
+
+## Dados
+
+- Empresa: Valepan
+- Fundação: 1991
+- Endereço: Rua Luiz de Camões, nº 266, Alambari, Resende - RJ, Brasil
+- Telefone / WhatsApp: +55 24 99978-4591
+- Horário: segunda a sexta, 8h às 18h
+- E-mail comercial: comercial@valepan.com
+- Trabalhe conosco: rh@valepan.com
+- Site: https://valepan.com/
+- Portal do revendedor: https://pedidos.valepan.com
+
+## WhatsApp
+
+https://wa.me/5524999784591
+
+Mensagens típicas do site:
+
+- Orçamento: “Olá! Vim pelo site da Valepan e gostaria de um orçamento.”
+- Atendimento: “Olá! Vim pelo site da Valepan e gostaria de falar com o atendimento.”
+- Parceria de distribuição: “Olá! Sou distribuidor em outro estado e gostaria de falar com a Valepan sobre parceria.”
+
+## Redes
+
+- Instagram: https://www.instagram.com/valepan.oficial/
+- TikTok: https://www.tiktok.com/@valepan.oficial
+
+Fonte: https://valepan.com/llms/depoimentos.md
+
+# Cases e depoimentos — Valepan
+
+Fonte: https://valepan.com/#depoimentos
+
+Parceiros descrevem padrão do pão, logística e relacionamento comercial.
+
+## Giulio — Sampa Burger
+
+Padrão: a aparência se mantém sempre; o pão é estruturado para aguentar o delivery e a base segura quando cai o suco da carne.
+
+## Careca — Sanduba do Careca
+
+Escolhemos pela agilidade de entrega, pelo padrão que vi nos processos ao visitar a fábrica e pelo pão que é leve, mas ao mesmo tempo resistente.
+
+## Vini — City Burger
+
+Qualidade, facilidade na entrega e, principalmente, o trato: quando vieram na loja, tiveram todo o cuidado de trocar uma ideia e entender a nossa história. Não pretendo trocar de pão por nada.

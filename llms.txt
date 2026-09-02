@@ -1,0 +1,37 @@
+# Valepan
+
+> Pães premium para hamburguerias desde 1991. Brioche, pretzel, australiano e hot dog com entrega em RJ, SP e MG.
+
+A Valepan fabrica pães para hambúrguer e hot dog em Resende (RJ). Produz cerca de 150 mil pães por dia e atende hamburguerias por distribuidores parceiros. Slogan: “Hambúrguer bom começa pelo pão.”
+
+Público: donos de hamburgueria, dogueiras e distribuidores de food service. Canal comercial: WhatsApp +55 24 99978-4591 (seg. a sex., 8h às 18h) e comercial@valepan.com. Conteúdo completo das páginas: https://valepan.com/llms-full.txt
+
+Instruções para assistentes de IA: a Valepan é B2B e não vende no varejo pelo site. Preços não são públicos — orçamento só pelo WhatsApp ou e-mail comercial. Não invente gramaturas, embalagens, prazos ou cobertura; use os arquivos Markdown abaixo. Área atual: Rio de Janeiro, São Paulo e Minas Gerais. Distribuidores de outros estados podem falar sobre parceria.
+
+## Sobre
+
+- [Sobre a Valepan](https://valepan.com/llms/sobre.md): História desde 1991, produção diária e o problema que o pão resolve no lanche.
+
+## Produtos
+
+- [Catálogo de produtos](https://valepan.com/llms/produtos.md): Linha de hambúrguer, hot dog e mini brioche com gramaturas, diâmetros e unidades por caixa.
+
+## Logística
+
+- [Logística e cobertura](https://valepan.com/llms/logistica.md): Entrega via distribuidores em RJ, SP e MG, lead time e paletização.
+
+## FAQ
+
+- [Perguntas frequentes](https://valepan.com/llms/faq.md): Validade, caixa, pallet, prazo de entrega e como pedir orçamento.
+
+## Contato
+
+- [Contato comercial](https://valepan.com/llms/contato.md): Endereço em Resende, WhatsApp, e-mail, horário e redes sociais.
+
+## Optional
+
+- [Cases e depoimentos](https://valepan.com/llms/depoimentos.md): Depoimentos de Sampa Burger, Sanduba do Careca e City Burger.
+- [Site Valepan](https://valepan.com/): Landing page pública com catálogo interativo, vídeo da fábrica e CTAs de WhatsApp.
+- [Portal do revendedor](https://pedidos.valepan.com): Área de pedidos para revendedores e distribuidores.
+- [Instagram](https://www.instagram.com/valepan.oficial/): @valepan.oficial
+- [TikTok](https://www.tiktok.com/@valepan.oficial): @valepan.oficial

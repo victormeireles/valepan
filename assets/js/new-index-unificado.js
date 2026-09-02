@@ -521,6 +521,15 @@
           var open = !card.classList.contains("is-open");
           card.classList.toggle("is-open", open);
           toggle.setAttribute("aria-expanded", open ? "true" : "false");
+          if (open && typeof window.valepanTrackMeta === "function") {
+            var titleEl = card.querySelector(".product-reveal-card__title");
+            var productName = titleEl ? titleEl.textContent.replace(/\s+/g, " ").trim() : "Produto";
+            window.valepanTrackMeta("ViewContent", {
+              content_name: productName,
+              content_category: "produtos",
+              content_type: "product",
+            });
+          }
         });
       }
 

@@ -1,5 +1,12 @@
 # ValePan - Apache Configuration
 
+# MIME types for LLM-readable files (llms.txt, Markdown)
+<IfModule mod_mime.c>
+    AddType text/plain .txt
+    AddType text/markdown .md
+</IfModule>
+AddDefaultCharset UTF-8
+
 # Enable Rewrite Engine
 <IfModule mod_rewrite.c>
     RewriteEngine On

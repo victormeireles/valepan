@@ -4,6 +4,8 @@ User-agent: *
 Allow: /
 Disallow: /media/
 
+# Índice para assistentes de IA: https://valepan.com/llms.txt
+
 # Sitemap
 Sitemap: https://valepan.com/sitemap.xml
 
