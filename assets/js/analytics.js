@@ -1,6 +1,8 @@
 /**
  * Google Analytics 4 (gtag) — ID: G-FRN2ZLQS62
- * Meta Pixel — eventos: PageView (base), Contact/Lead (WhatsApp), ViewContent (catálogo)
+ * Meta Pixel — PageView (base), Contact/Lead (WhatsApp), ViewContent (catálogo)
+ *
+ * Funil GA4: view_item_list (catálogo) → view_item (detalhes) → generate_lead (WhatsApp)
  */
 window.dataLayer = window.dataLayer || [];
 function gtag() {
@@ -9,13 +11,32 @@ function gtag() {
 gtag("js", new Date());
 gtag("config", "G-FRN2ZLQS62");
 
-(function initMetaEvents() {
+(function initFunnelEvents() {
   function trackMeta(event, params) {
     if (typeof window.fbq !== "function") return;
     window.fbq("track", event, params || {});
   }
 
+  function trackGa(event, params) {
+    if (typeof window.gtag !== "function") return;
+    window.gtag("event", event, params || {});
+  }
+
   window.valepanTrackMeta = trackMeta;
+
+  window.valepanTrackProductView = function (productName) {
+    var name = productName || "Produto";
+    trackMeta("ViewContent", {
+      content_name: name,
+      content_category: "produtos",
+      content_type: "product",
+    });
+    trackGa("view_item", {
+      item_name: name,
+      item_category: "produtos",
+      items: [{ item_name: name, item_category: "produtos" }],
+    });
+  };
 
   function whatsAppContentName(anchor) {
     var href = anchor.getAttribute("href") || "";
@@ -40,10 +61,15 @@ gtag("config", "G-FRN2ZLQS62");
   function trackCatalogView(contentName) {
     if (catalogViewed) return;
     catalogViewed = true;
+    var name = contentName || "Catálogo";
     trackMeta("ViewContent", {
-      content_name: contentName || "Catálogo",
+      content_name: name,
       content_category: "catalogo",
       content_type: "product_group",
+    });
+    trackGa("view_item_list", {
+      item_list_name: name,
+      item_list_id: "catalogo",
     });
   }
 
@@ -54,12 +80,16 @@ gtag("config", "G-FRN2ZLQS62");
     var wa = target.closest('a[href*="wa.me"]');
     if (wa) {
       var name = whatsAppContentName(wa);
-      var payload = {
+      var metaPayload = {
         content_name: name,
         content_category: "whatsapp",
       };
-      trackMeta("Contact", payload);
-      trackMeta("Lead", payload);
+      trackMeta("Contact", metaPayload);
+      trackMeta("Lead", metaPayload);
+      trackGa("generate_lead", {
+        method: "whatsapp",
+        item_name: name,
+      });
       return;
     }
 
