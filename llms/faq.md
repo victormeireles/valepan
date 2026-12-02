@@ -16,7 +16,7 @@ No pallet, cada andar com 6 caixas — total de 42 a 48 caixas por pallet.
 
 ## Quantas unidades vêm em cada caixa?
 
-No geral, a caixa possui 48 pães; na gramatura 50 g vêm 60 unidades. Mini brioche: 144 unidades por caixa.
+No geral, a caixa possui 48 pães; na gramatura 50 g vêm 60 unidades. Mini brioche (20 g e 30 g): 144 unidades por caixa.
 
 ## Qual o prazo de entrega (lead time)?
 

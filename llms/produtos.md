@@ -13,9 +13,9 @@ Linha de pães artesanais para hambúrguer, hot dog e mini brioche. Preços não
 | 65 g | 10,5–11,5 cm | 48 un. |
 | 75 g | 11–12 cm | 48 un. |
 | Hot dog (70 g e 90 g) | Consulte o comercial | 48 un. |
-| Mini brioche (20 g) | Consulte o comercial | 144 un. |
+| Mini brioche (20 g e 30 g) | Consulte o comercial | 144 un. |
 
-No geral a caixa tem 48 pães; na gramatura 50 g vêm 60 unidades. Mini brioche: 144 unidades por caixa.
+No geral a caixa tem 48 pães; na gramatura 50 g vêm 60 unidades. Mini brioche (20 g e 30 g): 144 unidades por caixa.
 
 ## Hambúrguer
 
@@ -109,12 +109,12 @@ Formato maior para recheios generosos.
 
 ### Mini Brioche
 
-Gramatura: 20 g. Embalagem: 144 un.
+Gramaturas: 20 g e 30 g. Embalagem: 144 un. em cada gramatura.
 
 Para sliders, eventos e degustações.
 
 ### Mini Cortado
 
-Gramatura: 20 g. Embalagem: 144 un.
+Gramaturas: 20 g e 30 g. Embalagem: 144 un. em cada gramatura.
 
 Já cortado, pronto para montagem rápida em sliders, eventos e degustações.

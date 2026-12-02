@@ -388,17 +388,17 @@
   var PRODUTOS_MINI = [
     {
       name: "Mini Brioche",
-      grams: [20],
+      grams: [20, 30],
       img: "assets/img/produtos/mini.webp",
       desc:
-        "Mini brioche de 20 g para sliders, eventos e degustações — mesmo padrão Valepan em tamanho compacto.",
+        "Mini brioche de 20 g e 30 g para sliders, eventos e degustações — mesmo padrão Valepan em tamanho compacto. Caixa com 144 pães.",
     },
     {
       name: "Mini Cortado",
-      grams: [20],
+      grams: [20, 30],
       img: "assets/img/produtos/mini-cortado.webp",
       desc:
-        "Mini brioche de 20 g já cortado — mesmo padrão Valepan, pronto para montagem rápida em sliders, eventos e degustações.",
+        "Mini brioche de 20 g e 30 g já cortado — mesmo padrão Valepan, pronto para montagem rápida em sliders, eventos e degustações. Caixa com 144 pães.",
     },
   ];
 
